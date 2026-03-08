@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Prescription</title>
+
+<style>
+
+body{
+background:#eee;
+margin:0;
+font-family:Arial;
+}
+
+.container{
+width:1000px;
+margin:auto;
+position:relative;
+}
+
+.container img{
+width:100%;
+}
+
+input, textarea{
+position:absolute;
+border:none;
+background:transparent;
+font-size:16px;
+outline:none;
+}
+
+/* PATIENT DETAILS */
+
+.dt{
+top:200px;
+left:800px;
+width:450px;
+}
+
+.name{
+top:260px;
+left:220px;
+width:420px;
+}
+
+.co{
+top:300px;
+left:220px;
+width:450px;
+}
+
+.age{
+top:295px;
+left:885px;
+width:70px;
+}
+
+.wt{
+top:340px;
+left:885px;
+width:70px;
+}
+
+.bp{
+top:383px;
+left:825px;
+width:100px;
+}
+
+.ce{
+top:335px;
+left:220px;
+width:450px;
+}
+
+.med1{
+top:525px;
+left:180px;
+width:450px;
+}
+
+.med2{
+top:590px;
+left:180px;
+width:450px;
+}
+
+.med3{
+top:655px;
+left:180px;
+width:450px;
+}
+
+.med4{
+top:720px;
+left:180px;
+width:450px;
+}
+
+.med5{
+top:785px;
+left:180px;
+width:450px;
+}
+
+.med6{
+top:850px;
+left:180px;
+width:450px;
+}
+
+.amt1{
+top:525px;
+left:660px;
+width:450px;
+}
+
+.amt2{
+top:590px;
+left:660px;
+width:450px;
+}
+
+.amt3{
+top:655px;
+left:660px;
+width:450px;
+}
+
+.amt4{
+top:720px;
+left:660px;
+width:450px;
+}
+
+.amt5{
+top:785px;
+left:660px;
+width:450px;
+}
+
+.amt6{
+top:850px;
+left:660px;
+width:450px;
+}
+
+/* ADVICE */
+
+.adv{
+top:700px;
+left:40px;
+width:200px;
+height:150px;
+}
+
+/* PRINT */
+
+button{
+margin:20px;
+padding:10px 20px;
+}
+
+@media print{
+button{display:none;}
+body{background:white;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="prescription.jpg">
+
+<input class="name" placeholder="Name">
+<input class="co" placeholder="C/O">
+<input class="age" placeholder="Age">
+<input class="wt" placeholder="Wt">
+<input class="bp" placeholder="BP">
+<input class="ce" placeholder="C/E">
+<input class="med1" placeholder="Medicine1">
+<input class="med2" placeholder="Medicine2">
+<input class="med3" placeholder="Medicine3">
+<input class="med4" placeholder="Medicine4">
+<input class="med5" placeholder="Medicine5">
+<input class="med6" placeholder="Medicine6">
+<input class="amt1" placeholder="Amount1">
+<input class="amt2" placeholder="Amount2">
+<input class="amt3" placeholder="Amount3">
+<input class="amt4" placeholder="Amount4">
+<input class="amt5" placeholder="Amount5">
+<input class="amt6" placeholder="Amount6">
+<input class="dt" placeholder="Date">
+<textarea class="adv" placeholder="Advice"></textarea>
+
+</div>
+
+<center>
+<button onclick="window.print()">Print Prescription</button>
+</center>
+
+</body>
+</html>
